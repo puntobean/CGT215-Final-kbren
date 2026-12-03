@@ -15,7 +15,7 @@ void Car::update()
 {
 	body.move(speed, 0);
 
-	if (body.getPosition().x > 800)
+	if (body.getPosition().x > 1200)
 	{
 		body.setPosition(-80, body.getPosition().y);
 	}

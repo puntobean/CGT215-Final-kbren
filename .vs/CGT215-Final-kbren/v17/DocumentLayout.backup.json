@@ -7,6 +7,14 @@
       "RelativeMoniker": "D:0:0:{E00D0412-B628-4D42-BE3F-1D33628F7D58}|CGT215-Final-kbren.vcxproj|solutionrelative:CGT215-Final-kbren.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{E00D0412-B628-4D42-BE3F-1D33628F7D58}|CGT215-Final-kbren.vcxproj|C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\Lizard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E00D0412-B628-4D42-BE3F-1D33628F7D58}|CGT215-Final-kbren.vcxproj|solutionrelative:Lizard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00D0412-B628-4D42-BE3F-1D33628F7D58}|CGT215-Final-kbren.vcxproj|C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\Log.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E00D0412-B628-4D42-BE3F-1D33628F7D58}|CGT215-Final-kbren.vcxproj|solutionrelative:Log.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\Frog.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Frog.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
@@ -18,11 +26,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Lizard.cpp",
+              "DocumentMoniker": "C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\Lizard.cpp",
+              "RelativeDocumentMoniker": "Lizard.cpp",
+              "ToolTip": "C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\Lizard.cpp",
+              "RelativeToolTip": "Lizard.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T02:12:14.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Log.cpp",
+              "DocumentMoniker": "C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\Log.cpp",
+              "RelativeDocumentMoniker": "Log.cpp",
+              "ToolTip": "C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\Log.cpp",
+              "RelativeToolTip": "Log.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T00:49:40.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Frog.cpp",
               "DocumentMoniker": "C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\Frog.cpp",
               "RelativeDocumentMoniker": "Frog.cpp",
@@ -39,9 +73,9 @@
               "Title": "CGT215-Final-kbren.cpp",
               "DocumentMoniker": "C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\CGT215-Final-kbren.cpp",
               "RelativeDocumentMoniker": "CGT215-Final-kbren.cpp",
-              "ToolTip": "C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\CGT215-Final-kbren.cpp",
-              "RelativeToolTip": "CGT215-Final-kbren.cpp",
-              "ViewState": "AgIAABAAAAAAAAAAAAAUwB8AAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\katja\\source\\repos\\CGT215-Final-kbren\\CGT215-Final-kbren.cpp*",
+              "RelativeToolTip": "CGT215-Final-kbren.cpp*",
+              "ViewState": "AgIAAOUAAAAAAAAAAAASwOoAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-02T20:27:59.679Z",
               "EditorCaption": ""

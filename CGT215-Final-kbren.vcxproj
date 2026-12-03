@@ -126,12 +126,22 @@
   <ItemGroup>
     <ClCompile Include="Car.cpp" />
     <ClCompile Include="CGT215-Final-kbren.cpp" />
+    <ClCompile Include="Lizard.cpp" />
+    <ClCompile Include="Log.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Car.h" />
+    <ClInclude Include="Lizard.h" />
+    <ClInclude Include="Log.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="frogger_bgm.mp3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="x64\Debug\arial.ttf" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
