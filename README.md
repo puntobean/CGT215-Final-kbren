@@ -28,3 +28,6 @@ List of mechanics as per initial proposal and their current implementation statu
 
 Additional Feature: Moving Enemy
 Implemented. The lizard randomly spawns on a log and will move back and forth across it for the duration of the level.
+
+Extra:
+Arcade background music plays, as well as a sound effect when the player presses a movement key.
