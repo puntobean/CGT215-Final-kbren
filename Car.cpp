@@ -1,5 +1,7 @@
 #include "Car.h"
 
+using namespace sf;
+
 Car::Car(float x, float y, float speed)
 {
 	body.setSize(Vector2f(80.f, 50.f));

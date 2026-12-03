@@ -23,6 +23,13 @@ int main()
 	//starting pos
 	frog.setPosition(windowWidth / 2 - tileSize / 2, windowHeight - tileSize);
 
+	//create cars
+	vector<Car> cars;
+
+	cars.push_back(Car(0, 100, .1f));
+	cars.push_back(Car(300, 200, .2f));
+	cars.push_back(Car(100, 300, .15f));
+
 	//game loop
 	while (window.isOpen())
 	{
@@ -54,6 +61,13 @@ int main()
 				}
 			}
 		}
+
+		//update cars
+		for (auto& car : cars)
+		{
+			car.update();
+		}
+
 		//boundaries
 		if (frog.getPosition().x < 0)
 		{
@@ -77,7 +91,14 @@ int main()
 
 		//draw the window
 		window.clear(Color::Black);
+		
+		//draw cars
+		for (auto& car : cars)
+		{
+			car.draw(window);
+		}
 
+		//draw frog
 		frog.setOutlineThickness(2);
 		frog.setOutlineColor(Color::White);
 		window.draw(frog);
